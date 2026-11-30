@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.6.0",
+    "version":  "0.6.1",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.6.0/Elpita-Setup-0.6.0-x64.exe",
-    "sha256":  "d2817bedb42b22695af5e049095a74798545568c16b8f3cc629212ba8fe916ef",
-    "sizeBytes":  41089584,
-    "releaseNotes":  "Giao diện gọn như VS Code: bỏ ribbon, còn một hàng menu và một hàng công cụ. Tìm lệnh Ctrl+Shift+P, gõ không dấu. Thanh biểu tượng bên trái mở từng panel; panel Trang thu nhỏ để chuyển, sắp xếp, xóa trang. Chuột phải lên chú thích để chỉnh sửa nhanh. Chuyển trang kiểu Bluebeam và quay lại chỗ xem trước bằng Alt+←/→. Tab có dấu ● khi chưa lưu."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.6.1/Elpita-Setup-0.6.1-x64.exe",
+    "sha256":  "50987829ec3595d80152799d6c824e68a937784b4cd06177109568d4755456f7",
+    "sizeBytes":  41092455,
+    "releaseNotes":  "Thêm chỗ cho bản vẽ: hàng menu kiêm luôn thanh tiêu đề, như VS Code. Bỏ thanh tiêu đề của Windows; phần trên cửa sổ chỉ còn hàng menu và hàng công cụ. Nút Thu nhỏ, Phóng to, Đóng nằm ở góc phải hàng menu. Kéo chỗ trống để di chuyển cửa sổ, nhấp đúp để phóng to; Snap của Windows vẫn dùng được. Muốn dùng lại thanh tiêu đề cũ: Cài đặt › Không gian làm việc › \"Dùng thanh tiêu đề của Windows\", rồi mở lại Elpita."
 }
