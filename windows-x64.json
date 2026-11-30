@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.5.0",
+    "version":  "0.6.0",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.5.0/Elpita-Setup-0.5.0-x64.exe",
-    "sha256":  "742a907f6f46a09dc9b17efd60cc9057d7f27e95b98e5e01adf53b3acfdaee57",
-    "sizeBytes":  41057965,
-    "releaseNotes":  "Rộng chỗ xem bản vẽ hơn: chuyển trang, zoom, công cụ và hướng dẫn thao tác xuống thanh trạng thái; ribbon thấp từ 193 xuống 125 px. Tìm chữ không cần gõ dấu. Tự nhận tỷ lệ bản vẽ trong PDF; lưu số đo theo chuẩn PDF. Bắt điểm thêm trung điểm, giao điểm, tâm cung. So sánh bản vẽ nhanh hơn, gộp PDF nhỏ hơn, hoàn tác giữ nhiều bước hơn. OCR đọc bản vẽ khổ lớn và chữ dọc. Chồng/ghép bản vẽ xuất vector."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.6.0/Elpita-Setup-0.6.0-x64.exe",
+    "sha256":  "d2817bedb42b22695af5e049095a74798545568c16b8f3cc629212ba8fe916ef",
+    "sizeBytes":  41089584,
+    "releaseNotes":  "Giao diện gọn như VS Code: bỏ ribbon, còn một hàng menu và một hàng công cụ. Tìm lệnh Ctrl+Shift+P, gõ không dấu. Thanh biểu tượng bên trái mở từng panel; panel Trang thu nhỏ để chuyển, sắp xếp, xóa trang. Chuột phải lên chú thích để chỉnh sửa nhanh. Chuyển trang kiểu Bluebeam và quay lại chỗ xem trước bằng Alt+←/→. Tab có dấu ● khi chưa lưu."
 }
