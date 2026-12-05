@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.8.0",
+    "version":  "0.8.1",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.8.0/Elpita-Setup-0.8.0-x64.exe",
-    "sha256":  "04a20f042a45836a41476358cf758562b8a300aacafd4da285b7cd320dbc6aa2",
-    "sizeBytes":  41138822,
-    "releaseNotes":  "Tô sáng chữ ngay khi chọn, và đọc lâu dễ chịu hơn. Chọn chữ là hiện thanh nhỏ: tô sáng 5 màu, gạch chân, gạch ngang hoặc chép. Nhấp đúp để chọn nhanh một từ. Phần tô lưu chuẩn PDF, mở bằng phần mềm khác vẫn thấy. Màu giấy Trắng, Ngà hoặc Tối (Hiển thị › Màu giấy, hoặc nút trên thanh đọc); giấy ngà dịu mắt khi đọc lâu. In và xuất vẫn giữ màu gốc. Trong chế độ đọc có nút Cắt lề trắng: bỏ lề thừa của trang để chữ to hơn. Mở lại tài liệu đúng trang, đúng chỗ và đúng mức phóng như lần trước. F11 để xem toàn màn hình, nhấn lại để trở về."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.8.1/Elpita-Setup-0.8.1-x64.exe",
+    "sha256":  "d0bdd1a46546d62bd6642de4a47152085596d550d3ac672536d8f738c4e793d4",
+    "sizeBytes":  41143996,
+    "releaseNotes":  "Bản vá lỗi: đóng ứng dụng ổn định hơn, bảng bên và toàn màn hình hoạt động đúng. Sửa lỗi có thể làm ứng dụng báo lỗi khi đóng lúc đang mở tài liệu. Bảng bên đang ẩn khi mở ứng dụng: nhấp nút một lần là hiện ngay (trước đây phải nhấp hai lần). Đóng ứng dụng khi đang toàn màn hình (F11): lần sau mở lại cửa sổ vẫn phóng to như trước."
 }
