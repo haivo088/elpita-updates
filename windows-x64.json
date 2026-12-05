@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.6.2",
+    "version":  "0.7.0",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.6.2/Elpita-Setup-0.6.2-x64.exe",
-    "sha256":  "d058d47326f781718611a1061799905f13721c318e0ee00e4f3f4ad33806802b",
-    "sizeBytes":  41095858,
-    "releaseNotes":  "Mở bản vẽ lớn không còn \"đứng hình\": thấy tiến độ và hủy được. Khi mở file PDF lớn, giữa màn hình hiện thẻ \"Đang mở bản vẽ…\" kèm số trang đã đọc, có nút Hủy. Danh sách Gần đây và file ghim hiện ngay, không còn treo khi có file nằm trên ổ mạng chưa kết nối."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.7.0/Elpita-Setup-0.7.0-x64.exe",
+    "sha256":  "c217dca3af222696953d7a0fadef08b020a3f964e13109292490a0dcee9c994a",
+    "sizeBytes":  41120598,
+    "releaseNotes":  "Chế độ đọc: nhấn Ctrl+H để đọc tài liệu chữ liền mạch, không rối mắt. Ctrl+H ẩn hàng công cụ, thanh biểu tượng, các bảng và thanh trạng thái; nhấn lại hoặc Esc để trở về đúng như trước. Trang tự vừa khổ đọc dễ nhìn (không phóng quá 125 %); đổi cỡ bằng Ctrl+lăn chuột thì lần sau vẫn nhớ. Thanh nhỏ nổi phía dưới, tự mờ khi không dùng: chuyển trang, phóng to/thu nhỏ, Kéo/Chọn chữ, Tìm và Thoát. Phím cách và mũi tên lên/xuống cuộn trang ở mọi kiểu hiển thị. Chia ngang màn hình đổi sang Ctrl+Shift+H."
 }
