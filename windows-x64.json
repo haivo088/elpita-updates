@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.7.0",
+    "version":  "0.8.0",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.7.0/Elpita-Setup-0.7.0-x64.exe",
-    "sha256":  "c217dca3af222696953d7a0fadef08b020a3f964e13109292490a0dcee9c994a",
-    "sizeBytes":  41120598,
-    "releaseNotes":  "Chế độ đọc: nhấn Ctrl+H để đọc tài liệu chữ liền mạch, không rối mắt. Ctrl+H ẩn hàng công cụ, thanh biểu tượng, các bảng và thanh trạng thái; nhấn lại hoặc Esc để trở về đúng như trước. Trang tự vừa khổ đọc dễ nhìn (không phóng quá 125 %); đổi cỡ bằng Ctrl+lăn chuột thì lần sau vẫn nhớ. Thanh nhỏ nổi phía dưới, tự mờ khi không dùng: chuyển trang, phóng to/thu nhỏ, Kéo/Chọn chữ, Tìm và Thoát. Phím cách và mũi tên lên/xuống cuộn trang ở mọi kiểu hiển thị. Chia ngang màn hình đổi sang Ctrl+Shift+H."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.8.0/Elpita-Setup-0.8.0-x64.exe",
+    "sha256":  "04a20f042a45836a41476358cf758562b8a300aacafd4da285b7cd320dbc6aa2",
+    "sizeBytes":  41138822,
+    "releaseNotes":  "Tô sáng chữ ngay khi chọn, và đọc lâu dễ chịu hơn. Chọn chữ là hiện thanh nhỏ: tô sáng 5 màu, gạch chân, gạch ngang hoặc chép. Nhấp đúp để chọn nhanh một từ. Phần tô lưu chuẩn PDF, mở bằng phần mềm khác vẫn thấy. Màu giấy Trắng, Ngà hoặc Tối (Hiển thị › Màu giấy, hoặc nút trên thanh đọc); giấy ngà dịu mắt khi đọc lâu. In và xuất vẫn giữ màu gốc. Trong chế độ đọc có nút Cắt lề trắng: bỏ lề thừa của trang để chữ to hơn. Mở lại tài liệu đúng trang, đúng chỗ và đúng mức phóng như lần trước. F11 để xem toàn màn hình, nhấn lại để trở về."
 }
