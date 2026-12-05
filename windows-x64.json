@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.8.1",
+    "version":  "0.8.2",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.8.1/Elpita-Setup-0.8.1-x64.exe",
-    "sha256":  "d0bdd1a46546d62bd6642de4a47152085596d550d3ac672536d8f738c4e793d4",
-    "sizeBytes":  41143996,
-    "releaseNotes":  "Bản vá lỗi: đóng ứng dụng ổn định hơn, bảng bên và toàn màn hình hoạt động đúng. Sửa lỗi có thể làm ứng dụng báo lỗi khi đóng lúc đang mở tài liệu. Bảng bên đang ẩn khi mở ứng dụng: nhấp nút một lần là hiện ngay (trước đây phải nhấp hai lần). Đóng ứng dụng khi đang toàn màn hình (F11): lần sau mở lại cửa sổ vẫn phóng to như trước."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.8.2/Elpita-Setup-0.8.2-x64.exe",
+    "sha256":  "0d20439ce6b85b9e5646a4f2272cc8e0c6a98b384170e2fc0f76ace6f0555d17",
+    "sizeBytes":  41141234,
+    "releaseNotes":  "Mở file PDF bằng Elpita ngay từ Windows. Cài đặt xong, Elpita có sẵn trong mục \"Mở bằng\" của file PDF; gỡ cài đặt sẽ dọn sạch mục này. Thêm lệnh Trợ giúp › Đặt làm ứng dụng PDF mặc định… (cũng có trong Tìm lệnh): mở thẳng trang Cài đặt Windows để chọn Elpita mở PDF mặc định."
 }
