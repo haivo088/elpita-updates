@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.10.0",
+    "version":  "0.10.1",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.10.0/Elpita-Setup-0.10.0-x64.exe",
-    "sha256":  "e93fcd0897329cff8b2edec50d9fb743289e1e618729b19457cd3797c967dc76",
-    "sizeBytes":  41174859,
-    "releaseNotes":  "Màn hình bắt đầu mới và giao diện gọn gàng, bo góc như các ứng dụng hiện đại. Khi chưa mở PDF, Elpita hiện màn hình bắt đầu: nút Mở, Tạo mới, Ghép file; danh sách file gần đây có ô lọc, ghim file hay dùng, menu chuột phải và đánh dấu file không còn ở chỗ cũ. Mở lại phiên trước: một nút mở lại đúng các PDF đang mở lần trước. Trong Cài đặt › Khi mở Elpita, chọn hiện màn hình bắt đầu, tự mở lại phiên trước, hoặc để trống. Màn hình bắt đầu báo khi có bản mới, nhấp vào để cập nhật; kèm vài phím tắt hữu ích. Kéo thả file PDF từ Windows vào bất kỳ chỗ nào trong cửa sổ để mở. File gần đây không tìm thấy (đã xóa, đổi tên, ổ mạng chưa kết nối): có nút tìm lại file hoặc bỏ khỏi danh sách. Thẻ tài liệu rõ hơn: thẻ đang mở nổi bật, ô xem đang làm việc có vạch màu. Vùng tài liệu và các bảng bên bo góc, cửa sổ bo góc trên Windows 11; khi chưa có trang, thanh công cụ vẽ được ẩn cho gọn. Hộp Cài đặt được sắp xếp lại theo nhóm rõ ràng. Nền trong mờ kiểu Windows 11 (Mica) cho khung cửa sổ, thanh công cụ và các bảng bên; tắt được trong Cài đặt › Giao diện."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.10.1/Elpita-Setup-0.10.1-x64.exe",
+    "sha256":  "0bf11879134dd4e94a0016e0556cf85994af92e3ba040af838b55fbf575b5018",
+    "sizeBytes":  41170474,
+    "releaseNotes":  "Phóng to cửa sổ đúng chuẩn Windows và nền trong mờ đẹp hơn. Nút phóng to/thu nhỏ hoạt động như mọi cửa sổ Windows: phóng to vừa khít màn hình, không lấn ra ngoài mép; nhấp đúp thanh tiêu đề, Win+↑ và thanh tác vụ cho kết quả giống nhau. Khi bật thanh tác vụ tự ẩn, đưa chuột xuống mép màn hình vẫn gọi được thanh tác vụ lúc Elpita đang phóng to. Nền trong mờ đổi sang kiểu Acrylic: khung cửa sổ và các bảng bên nhìn xuyên thấy nhẹ cửa sổ phía sau."
 }
