@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.11.0",
+    "version":  "0.12.0",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.11.0/Elpita-Setup-0.11.0-x64.exe",
-    "sha256":  "ec43f028b2c11b2bbf9d60a5354354fe63b581cc23e96324d179fd45270eeb84",
-    "sizeBytes":  41186680,
-    "releaseNotes":  "Chế độ đọc dễ dùng hơn và các menu gọn gàng, dễ tìm lệnh. Chế độ đọc chỉ còn một con trỏ: rê lên chữ để chọn chữ, kéo chỗ trống (hoặc chuột giữa) để kéo trang; nhấp đúp chọn một từ, nhấp ba lần chọn cả dòng. Rê chuột mượt cả trên trang nhiều chữ. Chuột phải khi đọc có Sao chép, Tìm chữ đang chọn, Trang trước/sau, Thoát chế độ đọc. Thanh tô sáng/gạch chân hiện đúng sau khi chọn chữ. Khi đọc: lăn chuột để cuộn, Ctrl+lăn hoặc Ctrl+= / Ctrl+− / Ctrl+0 để đổi cỡ chữ, phím ←/→ sang trang trước/sau. Con trỏ tự ẩn cùng thanh công cụ. Menu Hiển thị, Chú thích, Chỉnh sửa gọn hơn nhiều (khoảng 40–50 dòng còn chưa tới 20), lệnh được gom vào menu con; mọi lệnh vẫn tìm được trong Tìm lệnh. Góc phải hàng tiêu đề có nút Bố cục trang, Bảng bên trái (Ctrl+B), Chia ngang, Chia dọc như VS Code; bấm lại nút chia để gộp ô. Nút và ô nhập trong mọi hộp thoại có kiểu thống nhất với màn hình bắt đầu, rõ khi rê chuột hoặc đang nhập. Màn hình bắt đầu và các bảng bên hợp với nền trong mờ, có viền mảnh để tách bạch."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.0/Elpita-Setup-0.12.0-x64.exe",
+    "sha256":  "99ab928c2ffccab6a9ec8ff9fc66f6f79231f082472fcb83c795f2192f7eac4e",
+    "sizeBytes":  41471979,
+    "releaseNotes":  "Elpita có giao diện tiếng Anh và tiếng Việt, chọn trong Cài đặt. Thêm lựa chọn ngôn ngữ ở Cài đặt › Chung › Ngôn ngữ: Tự động theo Windows, English hoặc Tiếng Việt. Ngôn ngữ mới áp dụng khi mở lại Elpita. Mặc định Elpita theo ngôn ngữ hiển thị của Windows: Windows tiếng Việt thì giao diện tiếng Việt, còn lại là tiếng Anh. Menu, hàng công cụ, màn hình bắt đầu, Cài đặt, Stamp, chụp vùng và các hộp thoại đều đã được dịch. Một số thông báo lỗi chi tiết khi xử lý PDF và các nút OK/Cancel chuẩn của Windows vẫn hiện bằng tiếng Anh."
 }
