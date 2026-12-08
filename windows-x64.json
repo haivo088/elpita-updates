@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.12.4",
+    "version":  "0.12.5",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.4/Elpita-Setup-0.12.4-x64.exe",
-    "sha256":  "3aaa5744ea1a9aaba0ee9bfa8715b342c0cd61b28637f5a7b9d38a9583710720",
-    "sizeBytes":  41476926,
-    "releaseNotes":  "Sửa lỗi bản vẽ nhảy vị trí khi vừa kéo vừa phóng to. Đang kéo bản vẽ bằng chuột giữa mà lăn chuột để phóng to/thu nhỏ hoặc cuộn, bản vẽ không còn nhảy về chỗ cũ. Cuộn ngang bằng chuột không còn bị giật khi hiệu ứng phóng to đang chạy. Điểm bắt (snap) cập nhật ngay theo con trỏ sau khi lăn chuột phóng to hoặc cuộn."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.5/Elpita-Setup-0.12.5-x64.exe",
+    "sha256":  "6d0bfbb910df3131308f8ca7b714df3d792e40e3021f4fc11e3d163fbca09b98",
+    "sizeBytes":  41477805,
+    "releaseNotes":  "Bản vẽ lớn, nhiều chi tiết hiển thị ổn định hơn. Trang bản vẽ dày đặc (khổ A1, nhiều nét) không còn bị báo lỗi hay để trống khi đang vẽ lâu. Trang chưa hiển thị được sẽ tự thử lại sau vài giây, không cần mở lại file. Khi phóng to sâu mà máy thiếu bộ nhớ, Elpita giảm độ nét tạm thời thay vì để trống trang. Khi phóng to/thu nhỏ, hình cũ vẫn hiện trong lúc chờ hình nét hơn, đỡ chớp trắng. Trang rất nhỏ vẫn có hình xem trước đọc được."
 }
