@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.12.0",
+    "version":  "0.12.1",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.0/Elpita-Setup-0.12.0-x64.exe",
-    "sha256":  "99ab928c2ffccab6a9ec8ff9fc66f6f79231f082472fcb83c795f2192f7eac4e",
-    "sizeBytes":  41471979,
-    "releaseNotes":  "Elpita có giao diện tiếng Anh và tiếng Việt, chọn trong Cài đặt. Thêm lựa chọn ngôn ngữ ở Cài đặt › Chung › Ngôn ngữ: Tự động theo Windows, English hoặc Tiếng Việt. Ngôn ngữ mới áp dụng khi mở lại Elpita. Mặc định Elpita theo ngôn ngữ hiển thị của Windows: Windows tiếng Việt thì giao diện tiếng Việt, còn lại là tiếng Anh. Menu, hàng công cụ, màn hình bắt đầu, Cài đặt, Stamp, chụp vùng và các hộp thoại đều đã được dịch. Một số thông báo lỗi chi tiết khi xử lý PDF và các nút OK/Cancel chuẩn của Windows vẫn hiện bằng tiếng Anh."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.1/Elpita-Setup-0.12.1-x64.exe",
+    "sha256":  "08b83e6db19baef9a97ac826b80315f72cda44a08f6c30410c15bdb34ede53f7",
+    "sizeBytes":  41474893,
+    "releaseNotes":  "Kiểm tra và tải bản cập nhật ổn định hơn. Bản cài mới tự kiểm tra cập nhật ngay, không cần tự nhập địa chỉ máy chủ cập nhật. Nút \"Hủy tải\" dừng tải nhưng giữ hộp thoại mở để xem kết quả và tải lại. Mạng chậm vẫn tải được bộ cài lớn, không bị ngắt giữa chừng vì quá thời gian. Bộ cài đã tải được kiểm tra lại trước khi chạy; thư mục tải cũ được tự dọn. Thông báo lỗi khi kiểm tra cập nhật hiện bằng tiếng Việt."
 }
