@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.12.1",
+    "version":  "0.12.2",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.1/Elpita-Setup-0.12.1-x64.exe",
-    "sha256":  "08b83e6db19baef9a97ac826b80315f72cda44a08f6c30410c15bdb34ede53f7",
-    "sizeBytes":  41474893,
-    "releaseNotes":  "Kiểm tra và tải bản cập nhật ổn định hơn. Bản cài mới tự kiểm tra cập nhật ngay, không cần tự nhập địa chỉ máy chủ cập nhật. Nút \"Hủy tải\" dừng tải nhưng giữ hộp thoại mở để xem kết quả và tải lại. Mạng chậm vẫn tải được bộ cài lớn, không bị ngắt giữa chừng vì quá thời gian. Bộ cài đã tải được kiểm tra lại trước khi chạy; thư mục tải cũ được tự dọn. Thông báo lỗi khi kiểm tra cập nhật hiện bằng tiếng Việt."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.2/Elpita-Setup-0.12.2-x64.exe",
+    "sha256":  "1a9688895a5bc37a59b76d37b306614d0bc83e74a0b59cb35b28e9af0ec3a357",
+    "sizeBytes":  41475599,
+    "releaseNotes":  "Bản kiểm tra tính năng tự động cập nhật. Không thay đổi tính năng so với 0.12.1; dùng để thử cập nhật từ bản đã cài lên bản mới."
 }
