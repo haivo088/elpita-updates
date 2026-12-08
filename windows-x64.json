@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.12.2",
+    "version":  "0.12.4",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.2/Elpita-Setup-0.12.2-x64.exe",
-    "sha256":  "1a9688895a5bc37a59b76d37b306614d0bc83e74a0b59cb35b28e9af0ec3a357",
-    "sizeBytes":  41475599,
-    "releaseNotes":  "Bản kiểm tra tính năng tự động cập nhật. Không thay đổi tính năng so với 0.12.1; dùng để thử cập nhật từ bản đã cài lên bản mới."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.4/Elpita-Setup-0.12.4-x64.exe",
+    "sha256":  "3aaa5744ea1a9aaba0ee9bfa8715b342c0cd61b28637f5a7b9d38a9583710720",
+    "sizeBytes":  41476926,
+    "releaseNotes":  "Sửa lỗi bản vẽ nhảy vị trí khi vừa kéo vừa phóng to. Đang kéo bản vẽ bằng chuột giữa mà lăn chuột để phóng to/thu nhỏ hoặc cuộn, bản vẽ không còn nhảy về chỗ cũ. Cuộn ngang bằng chuột không còn bị giật khi hiệu ứng phóng to đang chạy. Điểm bắt (snap) cập nhật ngay theo con trỏ sau khi lăn chuột phóng to hoặc cuộn."
 }
