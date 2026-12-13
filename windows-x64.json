@@ -1,9 +1,9 @@
 {
     "schema":  1,
-    "version":  "0.12.5",
+    "version":  "0.14.1",
     "platform":  "windows-x64",
-    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.12.5/Elpita-Setup-0.12.5-x64.exe",
-    "sha256":  "6d0bfbb910df3131308f8ca7b714df3d792e40e3021f4fc11e3d163fbca09b98",
-    "sizeBytes":  41477805,
-    "releaseNotes":  "Bản vẽ lớn, nhiều chi tiết hiển thị ổn định hơn. Trang bản vẽ dày đặc (khổ A1, nhiều nét) không còn bị báo lỗi hay để trống khi đang vẽ lâu. Trang chưa hiển thị được sẽ tự thử lại sau vài giây, không cần mở lại file. Khi phóng to sâu mà máy thiếu bộ nhớ, Elpita giảm độ nét tạm thời thay vì để trống trang. Khi phóng to/thu nhỏ, hình cũ vẫn hiện trong lúc chờ hình nét hơn, đỡ chớp trắng. Trang rất nhỏ vẫn có hình xem trước đọc được."
+    "installerUrl":  "https://github.com/haivo088/elpita-updates/releases/download/v0.14.1/Elpita-Setup-0.14.1-x64.exe",
+    "sha256":  "7a111c300b85035a7f601897dd23f17e02a29e5b3cd12ffddd25fe8b0bedf764",
+    "sizeBytes":  76213285,
+    "releaseNotes":  "Sửa lỗi mở PDF sau khi xuất qua Excel và lỗi in khi ghi dữ liệu thất bại. Sau khi xuất PDF liên kết Excel, PDF mới mở đúng cách: không còn thay thế nhầm tài liệu đang mở. Khi máy in hoặc ổ ghi gặp lỗi, Elpita báo lỗi rõ ràng thay vì bỏ qua. Chế độ đọc: cuộn chuột, phím mũi tên và Space trượt mượt; chuyển trang trượt tới đầu trang mới; vuốt touchpad hơi lệch ngang vẫn cuộn xuống. Tối ưu nội bộ một số phần xử lý PDF, chú thích và so sánh tài liệu."
 }
